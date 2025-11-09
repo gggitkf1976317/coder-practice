@@ -1,0 +1,58 @@
+# 编译输出
+*.class
+*.log
+target/
+dist/
+build/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 环境变量
+.env.local
+.env.*.local
+
+# 测试
+coverage/
+*.test.js
+
+# 临时文件
+*.tmp
+*.temp
+
+# 日志
+logs/
+*.log
+
+# 依赖
+/target/
+/node_modules/
+
+# 打包文件
+*.jar
+*.war
+*.zip
+*.tar.gz
+
+# 数据库
+*.db
+*.sqlite
+
+# 其他
+.vercel
